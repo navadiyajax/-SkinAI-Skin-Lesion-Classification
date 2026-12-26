@@ -1,0 +1,2 @@
+total_test_images,correct_predictions,misclassified_predictions,accuracy_percent,error_rate_percent,checkpoint_epoch,validation_macro_f1
+1432,1096,336,76.53631284916202,23.463687150837988,10,0.5393189389390083

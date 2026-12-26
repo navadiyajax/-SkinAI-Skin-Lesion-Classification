@@ -1,0 +1,2 @@
+test_accuracy,test_precision_macro,test_recall_macro,test_macro_f1,test_weighted_f1,test_roc_auc_macro_ovr,checkpoint_epoch,validation_macro_f1
+0.7653631284916201,0.5851279092535131,0.6078988274785175,0.5805031466240514,0.7663787684112564,0.9311613832991116,10,0.5393189389390083

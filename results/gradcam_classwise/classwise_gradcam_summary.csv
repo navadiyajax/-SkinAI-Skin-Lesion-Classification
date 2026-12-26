@@ -1,0 +1,15 @@
+actual_class,prediction_type,predicted_class,confidence_percent,test_dataset_index,gradcam_file
+MEL,correct,MEL,99.95,32,MEL_correct.png
+MEL,incorrect,NV,77.42,0,MEL_incorrect.png
+NV,correct,NV,99.97,2,NV_correct.png
+NV,incorrect,DF,61.01,61,NV_incorrect.png
+BCC,correct,BCC,91.08,35,BCC_correct.png
+BCC,incorrect,NV,70.74,5,BCC_incorrect.png
+AKIEC,correct,AKIEC,99.88,27,AKIEC_correct.png
+AKIEC,incorrect,MEL,49.54,95,AKIEC_incorrect.png
+BKL,correct,BKL,99.4,7,BKL_correct.png
+BKL,incorrect,AKIEC,94.17,13,BKL_incorrect.png
+DF,correct,DF,98.43,1,DF_correct.png
+DF,incorrect,AKIEC,72.15,410,DF_incorrect.png
+VASC,correct,VASC,99.99,191,VASC_correct.png
+VASC,incorrect,NV,99.88,57,VASC_incorrect.png

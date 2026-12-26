@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Dataset and large model files
+data/
+models/*.pth
+models/*.pt
+
+# Backup files
+*.zip
+app_backup_before_features.py
+
+# Temporary files
+.streamlit/secrets.toml
+.env
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
