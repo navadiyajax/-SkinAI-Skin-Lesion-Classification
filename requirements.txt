@@ -7,3 +7,4 @@ numpy<2
 pandas
 pillow
 huggingface_hub
+pyarrow==19.0.1
