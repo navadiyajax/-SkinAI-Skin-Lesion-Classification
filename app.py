@@ -1,7 +1,7 @@
 ﻿import streamlit as st
 import torch
 import pandas as pd
-
+from huggingface_hub import hf_hub_download
 from PIL import Image
 from torchvision import transforms
 from src.model import ResNetTransformer
@@ -18,7 +18,8 @@ st.set_page_config(
 )
 
 DEVICE = torch.device("cpu")
-CHECKPOINT_PATH = "models/finetuned_best_model.pth"
+MODEL_REPO_ID = "Navadiya/SkinAI-Model"
+MODEL_FILENAME = "finetuned_best_model.pth"
 
 CLASS_NAMES = ["MEL", "NV", "BCC", "AKIEC", "BKL", "DF", "VASC"]
 
@@ -232,13 +233,18 @@ h1, h2, h3 {
 @st.cache_resource
 def load_model():
 
+    model_path = hf_hub_download(
+        repo_id=MODEL_REPO_ID,
+        filename=MODEL_FILENAME
+    )
+
     model = ResNetTransformer(
         num_classes=7,
         pretrained=False
     ).to(DEVICE)
 
     checkpoint = torch.load(
-        CHECKPOINT_PATH,
+        model_path,
         map_location=DEVICE,
         weights_only=False
     )
